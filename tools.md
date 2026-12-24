@@ -59,6 +59,7 @@ Table of Contents
 * [Kafka Schema UI](https://github.com/Landoop/schema-registry-ui)
 * [UI for Apache Kafka](https://github.com/kafbat/kafka-ui)
 * [LibreDB Studio](https://github.com/libredb/libredb-studio) - Web-based multi-database IDE with a read-only Kafka browser for topics, consumer group lag, brokers and messages
+* [Rahdar](https://rahdar.dev) - Web console for Kafka, RabbitMQ and ActiveMQ clusters
 
 
 ## Mirroring 
